@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="mn.battleship.controller.GameController" style="-fx-background-color:#f8fafc;">
+    <top>
+        <VBox spacing="6" style="-fx-background-color:#111827;" BorderPane.alignment="CENTER">
+            <padding><Insets top="14" right="20" bottom="14" left="20"/></padding>
+            <Label text="Battleship Game" style="-fx-text-fill:white; -fx-font-size:24px; -fx-font-weight:bold;"/>
+            <HBox spacing="20">
+                <Label fx:id="phaseLabel" text="Төлөв:" style="-fx-text-fill:#d1d5db; -fx-font-size:14px;"/>
+                <Label fx:id="currentPlayerLabel" text="Одоогийн тоглогч:" style="-fx-text-fill:#d1d5db; -fx-font-size:14px;"/>
+                <Label fx:id="remainingShipsLabel" text="Үлдсэн онгоц:" style="-fx-text-fill:#d1d5db; -fx-font-size:14px;"/>
+            </HBox>
+        </VBox>
+    </top>
+    <center>
+        <VBox spacing="16">
+            <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+            <Label fx:id="messageLabel" text="Message" style="-fx-font-size:16px; -fx-font-weight:bold;"/>
+            <HBox spacing="30" alignment="CENTER">
+                <VBox spacing="10" alignment="CENTER">
+                    <Label text="Өөрийн 10x10 талбар" style="-fx-font-size:18px; -fx-font-weight:bold;"/>
+                    <GridPane fx:id="ownBoard" hgap="3" vgap="3"/>
+                </VBox>
+                <VBox spacing="10" alignment="CENTER">
+                    <Label text="Эсрэг тал руу буудах 10x10 талбар" style="-fx-font-size:18px; -fx-font-weight:bold;"/>
+                    <GridPane fx:id="targetBoard" hgap="3" vgap="3"/>
+                </VBox>
+            </HBox>
+            <HBox spacing="12" alignment="CENTER">
+                <Button fx:id="rotateButton" text="Чиглэл: Horizontal" onAction="#rotate" prefWidth="180"/>
+                <Button fx:id="finishSetupButton" text="Setup info" onAction="#finishSetup" prefWidth="120"/>
+                <Button text="Main Menu" onAction="#mainMenu" prefWidth="120"/>
+            </HBox>
+            <HBox spacing="18" alignment="CENTER">
+                <Label text="O = Хоосон"/>
+                <Label text="X = Шархдсан"/>
+                <Label text="S = Сөнөсөн"/>
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>

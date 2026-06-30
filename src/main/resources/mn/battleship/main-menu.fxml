@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="mn.battleship.controller.MainMenuController" alignment="CENTER" spacing="18" style="-fx-background-color:#0f172a;">
+    <padding><Insets top="40" right="40" bottom="40" left="40"/></padding>
+    <Label text="BATTLESHIP" style="-fx-text-fill:white; -fx-font-size:48px; -fx-font-weight:bold;"/>
+    <Label text="JavaFX + MySQL 10x10 координатын тоглоом" style="-fx-text-fill:#cbd5e1; -fx-font-size:16px;"/>
+    <Button text="Тоглоом эхлүүлэх" onAction="#startGame" prefWidth="260" prefHeight="45"/>
+    <Button text="Дүрэм харах" onAction="#showRules" prefWidth="260" prefHeight="45"/>
+    <Button text="High Score харах" onAction="#showHighScore" prefWidth="260" prefHeight="45"/>
+    <Button text="Гарах" onAction="#exit" prefWidth="260" prefHeight="45"/>
+</VBox>
