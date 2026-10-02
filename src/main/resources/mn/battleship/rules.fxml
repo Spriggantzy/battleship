@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="mn.battleship.controller.RulesController" spacing="16" style="-fx-background-color:#f8fafc;">
+    <padding><Insets top="30" right="40" bottom="30" left="40"/></padding>
+    <Label text="Тоглоомын дүрэм" style="-fx-font-size:30px; -fx-font-weight:bold;"/>
+    <TextArea editable="false" wrapText="true" prefHeight="420" text="1. Хоёр тоглогч тус бүр 11x11 (0-10) талбар дээр 4 онгоцоо байршуулна.&#10;2. Онгоц бүр өөрийн хэлбэртэй: Тагнуулын (4), Сөнөөгч (5), Бөмбөгдөгч (8), Тээврийн (10) нүд.&#10;3. Чиглэл товчоор онгоцыг 4 зүг рүү эргүүлнэ. Онгоц давхцахгүй, талбараас гарахгүй байна.&#10;3. Ээлжлэн эсрэг талын координат руу буудна.&#10;4. miss бол ээлж шилжинэ.&#10;5. hit эсвэл sunk бол тухайн тоглогч дахин буудна.&#10;6. Эсрэг талын бүх онгоцыг сөнөөсөн тоглогч ялна."/>
+    <Button text="Main Menu рүү буцах" onAction="#back" prefWidth="200"/>
+</VBox>
